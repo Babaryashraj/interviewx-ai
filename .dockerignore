@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+coverage
+.git
+.gitignore
+.vercel
+.env
+.env.*
+!.env.example
+backend/data/interviews.json
+backend/data/*.tmp
+*.log
+.DS_Store
+Thumbs.db

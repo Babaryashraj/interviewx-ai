@@ -1,0 +1,6 @@
+{
+  "name": "InterviewX AI",
+  "description": "AI-powered personal technical interview coach with voice interaction, dynamic Gemini questioning, structured answer evaluation, and performance analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
